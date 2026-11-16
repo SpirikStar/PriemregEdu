@@ -1,0 +1,18 @@
+from supabase import create_client, Client
+from dotenv import load_dotenv
+import os
+import datetime
+
+load_dotenv()
+
+supabase: Client = create_client(
+    os.environ.get("SUPABASE_URL"),
+    os.environ.get("SUPABASE_PUBLISHABLE_KEY")
+)
+print(os.environ.get("SUPABASE_URL"))
+single_row = {
+    "content": "Иван Иванов",
+    "created_at": datetime.datetime.now()
+}
+response = supabase.table("test").insert(single_row).execute()
+print("Добавлена запись:", response.data)
