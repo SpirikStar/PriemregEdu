@@ -31,6 +31,8 @@ abstract final class AppIcons {
   static const sun = 'assets/icons/sun.svg';
   static const moon = 'assets/icons/moon.svg';
   static const bell = 'assets/icons/bell.svg';
+  static const chevronLeft = 'assets/icons/chevron_left.svg';
+  static const chevronRight = 'assets/icons/chevron_right.svg';
   static const home = 'assets/icons/home.svg';
   static const calendar = 'assets/icons/calendar.svg';
   static const academicCap = 'assets/icons/academic_cap.svg';

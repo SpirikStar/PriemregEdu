@@ -6,6 +6,7 @@ class AppColors extends ThemeExtension<AppColors> {
     required this.background,
     required this.surface,
     required this.textPrimary,
+    // required this.textMuted,
     required this.border,
     required this.navBar,
   });
