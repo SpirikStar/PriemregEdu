@@ -10,6 +10,7 @@ abstract final class AppTheme {
   static ThemeData _theme(AppColors colors, Brightness brightness) {
     return ThemeData(
       brightness: brightness,
+      fontFamily: 'Gilroy',
       scaffoldBackgroundColor: colors.background,
       colorScheme: ColorScheme.fromSeed(
         seedColor: AppColors.primary,
