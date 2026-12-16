@@ -30,9 +30,9 @@ class BottomNavBar extends StatelessWidget {
 
     return ClipRect(
       child: BackdropFilter(
-        filter: ImageFilter.blur(sigmaX: 16, sigmaY: 16),
-        child: ColoredBox(
-          color: colors.navBar,
+        filter: ImageFilter.blur(sigmaX: 20, sigmaY: 20),
+        child: DecoratedBox(
+          decoration: BoxDecoration(color: colors.navBar),
           child: SafeArea(
             top: false,
             child: Padding(
