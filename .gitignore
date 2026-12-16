@@ -6,3 +6,5 @@ tmp
 base.db
 
 icons
+
+.DS_Store
